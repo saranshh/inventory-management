@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   backend:
-    image: saranshhhh/inventory-backend:latest
+    build: ./backend
     container_name: inventory_backend
     restart: always
     ports:
